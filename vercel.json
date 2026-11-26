@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://everafter-wedding-guestbook.onrender.com/api/$1"
+    }
+  ]
+}
